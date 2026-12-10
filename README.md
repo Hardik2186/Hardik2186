@@ -14,7 +14,6 @@
 
 - 🎓 Computer Science Student  
 - 🧠 Strong interest in **DSA & Competitive Programming**
-- 💻 Solving **LeetCode problems daily**
 - 🌐 Building **Web Applications**
 - 🚀 Aspiring **Software Engineer**
 
